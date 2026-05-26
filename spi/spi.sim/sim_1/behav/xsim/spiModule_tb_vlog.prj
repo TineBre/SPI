@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../../../../Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv" \
+"../../../../../../../Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
