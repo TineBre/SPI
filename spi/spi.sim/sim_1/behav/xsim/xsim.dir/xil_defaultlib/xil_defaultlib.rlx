@@ -3,5 +3,5 @@
 May 22 2024
 19:03:11
 C:/Users/Uporabnik/Desktop/NDN/spi/spi.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,uvm,,,,,,
-C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv,1779792418,systemVerilog,,C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv,,spiModule;spi_obi_wrapper,,uvm,,,,,,
-C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv,1779618962,systemVerilog,,,C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv,spiModule_tb,,uvm,,,,,,
+C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv,1779874933,systemVerilog,,C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv,,spiModule;spiTopModul,,uvm,,,,,,
+C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv,1779875185,systemVerilog,,,C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv,spiModule_tb,,uvm,,,,,,

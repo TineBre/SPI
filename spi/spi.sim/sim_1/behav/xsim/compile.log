@@ -1,9 +1,9 @@
 INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module spiModule
-INFO: [VRFC 10-311] analyzing module spi_obi_wrapper
+INFO: [VRFC 10-311] analyzing module spiTopModul
 INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi_tb.sv" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module spiModule
 WARNING: [VRFC 10-3609] overwriting previous definition of module 'spiModule' [C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv:5]
-INFO: [VRFC 10-311] analyzing module spi_obi_wrapper
-WARNING: [VRFC 10-3609] overwriting previous definition of module 'spi_obi_wrapper' [C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv:121]
+INFO: [VRFC 10-311] analyzing module spiTopModul
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'spiTopModul' [C:/Users/Uporabnik/Downloads/P12-SPI_draft/P12-SPI_draft/spi.sv:121]
 INFO: [VRFC 10-311] analyzing module spiModule_tb
